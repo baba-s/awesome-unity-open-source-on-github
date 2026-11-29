@@ -1120,6 +1120,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [Unity-2D-Destruction](https://github.com/mjholtzem/Unity-2D-Destruction) ![GitHub last commit](https://img.shields.io/github/last-commit/mjholtzem/Unity-2D-Destruction?logoSize=auto) - Breaking 2D sprites into fragments for awesome destruction effects
 - [SpritedowAnimator](https://github.com/Elendow/SpritedowAnimator) ![GitHub last commit](https://img.shields.io/github/last-commit/Elendow/SpritedowAnimator?logoSize=auto) - Simple sprite animations avoiding the big and tedious Unity's Mechanim system
 - [ecs-instanced-sprite-renderer](https://github.com/toinfiniityandbeyond/ecs-instanced-sprite-renderer) ![GitHub last commit](https://img.shields.io/github/last-commit/toinfiniityandbeyond/ecs-instanced-sprite-renderer?logoSize=auto) - An example of a simple performant sprite renderer using new ECS system
+- [SpriteStudio Player for Unity](https://github.com/cri-middleware/SSPlayerForUnity) ![GitHub last commit](https://img.shields.io/github/last-commit/cri-middleware/SSPlayerForUnity?logoSize=auto) - Plays SpriteStudio animations with URP or the Built-in pipeline, imported from a .sspj project without code. [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations
 
 ## Static Code Analysis
 
