@@ -1249,6 +1249,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [UnityLauncher](https://github.com/unitycoder/UnityLauncher) ![GitHub last commit](https://img.shields.io/github/last-commit/unitycoder/UnityLauncher?logoSize=auto) - Unity Version Launcher
 - [UnityHook](https://github.com/HearthSim/UnityHook) ![GitHub last commit](https://img.shields.io/github/last-commit/HearthSim/UnityHook?logoSize=auto) - Platform to hook into Unity3D assemblies
 - [UnityPacker](https://github.com/FatihBAKIR/UnityPacker) ![GitHub last commit](https://img.shields.io/github/last-commit/FatihBAKIR/UnityPacker?logoSize=auto) - Create unitypackages without unity, from command line
+- [unitycn](https://github.com/wang1559458306/unitycn) ![GitHub last commit](https://img.shields.io/github/last-commit/wang1559458306/unitycn?logoSize=auto) - Download Unity 6/7 editors and build modules in mainland China without a VPN (public API + chunked concurrent download via free proxy pool).
 
 ## Lua
 
