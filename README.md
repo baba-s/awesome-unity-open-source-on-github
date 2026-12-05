@@ -819,6 +819,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [Unity-EasingLibraryVisualisation](https://github.com/noisecrime/Unity-EasingLibraryVisualisation) ![GitHub last commit](https://img.shields.io/github/last-commit/noisecrime/Unity-EasingLibraryVisualisation?logoSize=auto) - Front end visualisation of 40 common easing equations
 - [interpolations](https://github.com/phest/interpolations) ![GitHub last commit](https://img.shields.io/github/last-commit/phest/interpolations?logoSize=auto) - Lightweight library for smoothing movements and value progressions in code
 - [Tweens](https://github.com/jeffreylanters/unity-tweens) ![GitHub last commit](https://img.shields.io/github/last-commit/jeffreylanters/unity-tweens?logoSize=auto) - An open source, lightweight tweening engine with strictly typed script-based UI and object animations
+- [MeatMotion](https://github.com/Garume/MeatMotion) ![GitHub last commit](https://img.shields.io/github/last-commit/Garume/MeatMotion?logoSize=auto) - Fast tween library with seekable sequences and a LitMotion-compatible API
 
 ## Mesh
 
