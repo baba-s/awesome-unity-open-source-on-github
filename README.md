@@ -258,6 +258,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [unity-voxel](https://github.com/mattatz/unity-voxel) ![GitHub last commit](https://img.shields.io/github/last-commit/mattatz/unity-voxel?logoSize=auto) - Mesh voxelization
 - [Mesh-Voxelization](https://github.com/Scrawk/Mesh-Voxelization) ![GitHub last commit](https://img.shields.io/github/last-commit/Scrawk/Mesh-Voxelization?logoSize=auto) - Mesh voxelization
 - [unity-voxelizer](https://github.com/brianasu/unity-voxelizer) ![GitHub last commit](https://img.shields.io/github/last-commit/brianasu/unity-voxelizer?logoSize=auto) - Utility library to voxelize meshes
+- [VoxGeoFoliage](https://github.com/studentutu/VoxGeoFoliage) ![GitHub last commit](https://img.shields.io/github/last-commit/studentutu/VoxGeoFoliage?logoSize=auto) - Unity 6 URP foliage rendering with reusable branch assemblies and a voxelized forest example
 - [VoxReader](https://github.com/sandrofigo/VoxReader) ![GitHub last commit](https://img.shields.io/github/last-commit/sandrofigo/VoxReader?logoSize=auto) - Library to read .vox files created with MagicaVoxel
 
 ## Grass
