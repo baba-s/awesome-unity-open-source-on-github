@@ -1241,6 +1241,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [UABE](https://github.com/DerPopo/UABE) ![GitHub last commit](https://img.shields.io/github/last-commit/DerPopo/UABE?logoSize=auto) - Unity Assets Bundle Extractor
 - [UtinyRipper](https://github.com/mafaca/UtinyRipper) ![GitHub last commit](https://img.shields.io/github/last-commit/mafaca/UtinyRipper?logoSize=auto) - Tool for ripping assets from Engine resource files
 - [Il2CppDumper](https://github.com/Perfare/Il2CppDumper) ![GitHub last commit](https://img.shields.io/github/last-commit/Perfare/Il2CppDumper?logoSize=auto) - Get types, methods, fields, etc. from Unity Il2Cpp binary file
+- [XRef](https://github.com/alex09x/xref) ![GitHub last commit](https://img.shields.io/github/last-commit/alex09x/xref?logoSize=auto) - Command-line decompiler for IL2CPP and Mono builds: names methods, fields and strings from global-metadata.dat, prints class layouts and pseudo-C/C#
 - [AssetStudio](https://github.com/Perfare/AssetStudio) ![GitHub last commit](https://img.shields.io/github/last-commit/Perfare/AssetStudio?logoSize=auto) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles
 
 ## Tool
