@@ -843,6 +843,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [wavefunctioncollapse](https://github.com/marian42/wavefunctioncollapse) ![GitHub last commit](https://img.shields.io/github/last-commit/marian42/wavefunctioncollapse?logoSize=auto) - Walk through an infinite, procedurally generated city
 - [unity-polygon-2d-editor](https://github.com/NotWoods/unity-polygon-2d-editor) ![GitHub last commit](https://img.shields.io/github/last-commit/NotWoods/unity-polygon-2d-editor?logoSize=auto) - Uses the collider of a PolygonCollider2D to generate a mesh for a GameObject
 - [UnityRuntimePreviewGenerator](https://github.com/yasirkula/UnityRuntimePreviewGenerator) ![GitHub last commit](https://img.shields.io/github/last-commit/yasirkula/UnityRuntimePreviewGenerator) - Generate preview textures (thumbnails) for your GameObject's or materials on the fly
+- [Humagen](https://github.com/kirill01212/humagen) ![GitHub last commit](https://img.shields.io/github/last-commit/kirill01212/humagen?logoSize=auto) - Procedural humanoid character generator: bodies from height and BMI, faces, hairstyles and fitted clothing (GPL-3.0 or commercial license)
 
 ## Message Bus
 
