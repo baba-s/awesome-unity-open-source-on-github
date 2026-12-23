@@ -1242,6 +1242,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [UtinyRipper](https://github.com/mafaca/UtinyRipper) ![GitHub last commit](https://img.shields.io/github/last-commit/mafaca/UtinyRipper?logoSize=auto) - Tool for ripping assets from Engine resource files
 - [Il2CppDumper](https://github.com/Perfare/Il2CppDumper) ![GitHub last commit](https://img.shields.io/github/last-commit/Perfare/Il2CppDumper?logoSize=auto) - Get types, methods, fields, etc. from Unity Il2Cpp binary file
 - [AssetStudio](https://github.com/Perfare/AssetStudio) ![GitHub last commit](https://img.shields.io/github/last-commit/Perfare/AssetStudio?logoSize=auto) - AssetStudio is a tool for exploring, extracting and exporting assets and assetbundles
+- [unity-extractor](https://github.com/maged15/unity-extractor) ![GitHub last commit](https://img.shields.io/github/last-commit/maged15/unity-extractor?logoSize=auto) - Turns a built Unity game back into a Unity project with scenes, prefabs, HLSL shaders and C# source
 
 ## Tool
 
