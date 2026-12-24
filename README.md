@@ -636,6 +636,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [Unity-EdgeCollider2D-to-PolygonCollider2D-](https://github.com/JuanGdelaCruz/Unity-EdgeCollider2D-to-PolygonCollider2D-) ![GitHub last commit](https://img.shields.io/github/last-commit/JuanGdelaCruz/Unity-EdgeCollider2D-to-PolygonCollider2D-?logoSize=auto) - Editor tool which converts EdgeCollider2D to PolygonCollider2D
 - [unity-compile-in-background](https://github.com/baba-s/unity-compile-in-background) ![GitHub last commit](https://img.shields.io/github/last-commit/baba-s/unity-compile-in-background?logoSize=auto) - Start compiling without having to return focus to the Unity editor after changing the script
 - [unity-productivity-tools](https://github.com/martinhodler/unity-productivity-tools) ![GitHub last commit](https://img.shields.io/github/last-commit/martinhodler/unity-productivity-tools?logoSize=auto) - A unity package adding features like inspector buttons, GameObject grouping and property attributes
+- [UnityLab](https://github.com/ngdinhanh/UnityLab) ![GitHub last commit](https://img.shields.io/github/last-commit/ngdinhanh/UnityLab?logoSize=auto) - Free, Apache-2.0 Unity MCP server (39 tools) and live C# Hot Reload for Windows 10/11 x64 (Unity 2021.3 LTS / 2022.3 LTS / Unity 6)
 
 # UI
 
