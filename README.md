@@ -1260,6 +1260,7 @@ A categorized collection of awesome Unity open source on GitHub.
 
 - [LowPolyShapes](https://github.com/keijiro/LowPolyShapes) ![GitHub last commit](https://img.shields.io/github/last-commit/keijiro/LowPolyShapes?logoSize=auto) - Low poly basic shape library
 - [superpowers-asset-packs](https://github.com/sparklinlabs/superpowers-asset-packs) ![GitHub last commit](https://img.shields.io/github/last-commit/sparklinlabs/superpowers-asset-packs?logoSize=auto) - CC0-licensed asset packs for your games
+- [free-studio-packs-cc0](https://github.com/haidood/free-studio-packs-cc0) ![GitHub last commit](https://img.shields.io/github/last-commit/haidood/free-studio-packs-cc0?logoSize=auto) - CC0 public-domain MIDI clips, stereo WAV convolution impulse responses, and a 45-WAV drum kit for games
 
 ## Excel
 
