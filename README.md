@@ -944,6 +944,7 @@ A categorized collection of awesome Unity open source on GitHub.
 - [UnityBezierSolution](https://github.com/yasirkula/UnityBezierSolution) ![GitHub last commit](https://img.shields.io/github/last-commit/yasirkula/UnityBezierSolution?logoSize=auto) - A bezier spline solution
 - [unity-curve-utils](https://github.com/baba-s/unity-curve-utils) ![GitHub last commit](https://img.shields.io/github/last-commit/baba-s/unity-curve-utils?logoSize=auto) - A utility that can use 18 kinds of curve algorithm
 - [Unity3D-Curves](https://github.com/gabrielgiordan/Unity3D-Curves) ![GitHub last commit](https://img.shields.io/github/last-commit/gabrielgiordan/Unity3D-Curves?logoSize=auto) - 2D curves in polar and Cartesian coordinates, 3D curves
+- [UniSplines](https://github.com/CemErdogan/uni-splines) ![GitHub last commit](https://img.shields.io/github/last-commit/CemErdogan/uni-splines?logoSize=auto) - A spline package for Unity 6 with movers, mesh generators and a scene editor
 
 ## Event
 
